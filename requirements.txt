@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.6
+joblib
+threadpoolctl
+xgboost>=2.0
+torch>=2.6
